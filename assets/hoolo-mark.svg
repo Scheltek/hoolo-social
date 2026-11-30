@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="132 132 760 760" width="760" height="760">
+  <polygon points="512,172 806.4,342 806.4,682 512,852 217.6,682 217.6,342" fill="#B3FA7A" stroke="#B3FA7A" stroke-width="80" stroke-linejoin="round"/>
+  <g fill="none" stroke="#0E121C" stroke-width="58" stroke-linecap="round">
+    <circle cx="402" cy="470" r="88"/>
+    <circle cx="622" cy="470" r="88"/>
+    <path d="M412,642 Q512,712 612,642" stroke-width="52"/>
+  </g>
+  <g fill="#0E121C"><circle cx="416" cy="450" r="30"/><circle cx="636" cy="450" r="30"/></g>
+  <g transform="translate(736 214) rotate(14) scale(0.62)">
+    <path d="M0,170 L-78.8,53.1 A95,95 0 1 1 78.8,53.1 Z" fill="#A88FFF" stroke="#A88FFF" stroke-width="40" stroke-linejoin="round"/>
+    <circle cx="0" cy="0" r="40" fill="#0E121C"/>
+  </g>
+</svg>
