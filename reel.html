@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face { font-family: Nunito; src: url(assets/nunito.ttf); font-weight: 200 1000; }
+:root { --night:#0E121C; --panel:#1A1F2E; --mint:#B3FA7A; --purple:#A88FFF; --text:#F4F6FB; --muted:#9AA3B8; }
+* { margin:0; padding:0; box-sizing:border-box; }
+body { width:1080px; height:1920px; background:var(--night); font-family:Nunito, sans-serif; color:var(--text); overflow:hidden; position:relative; }
+#hex { position:absolute; inset:0; }
+.layer { position:absolute; left:0; right:0; text-align:center; }
+.big { font-weight:900; font-size:150px; letter-spacing:-3px; line-height:1; }
+.mid { font-weight:900; font-size:84px; line-height:1.08; letter-spacing:-1px; }
+.mid em, .big em { font-style:normal; color:var(--mint); }
+.sub { font-size:44px; color:var(--muted); font-weight:700; }
+.pill { display:inline-block; background:var(--mint); color:var(--night); font-weight:900; font-size:52px; padding:30px 54px; border-radius:36px; }
+.chip { position:absolute; background:var(--mint); color:var(--night); font-weight:900; font-size:44px; padding:14px 26px; border-radius:22px; box-shadow:0 10px 40px rgba(0,0,0,.5); }
+#phone { position:absolute; left:50%; width:620px; border-radius:64px; border:16px solid #222838; box-shadow:0 50px 140px rgba(0,0,0,.7), 0 0 0 2px rgba(179,250,122,.3); }
+#mark { position:absolute; left:50%; top:560px; width:300px; }
+#word { position:absolute; left:50%; top:900px; width:420px; }
+.shade { position:absolute; inset:0; background:radial-gradient(ellipse at 50% 45%, rgba(14,18,28,.0), rgba(14,18,28,.85) 75%); }
+</style></head>
+<body>
+<svg id="hex" viewBox="0 0 1080 1920"></svg>
+<div class="shade" id="shade"></div>
+<div class="layer big" id="t1" style="top:640px">Utrecht.</div>
+<div class="layer mid" id="t2" style="top:820px">Je stad is nu<br>een <em>spel.</em></div>
+<div class="layer mid" id="t3" style="top:190px">Elke nieuwe plek<br>licht <em>op.</em></div>
+<img id="phone" src="assets/phone-1.png">
+<div class="chip" id="c1">+10 XP</div>
+<div class="chip" id="c2">+10 XP</div>
+<div class="chip" id="c3" style="background:#A88FFF">Nieuw gebied ✦</div>
+<img id="mark" src="assets/hoolo-mark.svg">
+<img id="word" src="assets/hoolo-wordmark.svg">
+<div class="layer mid" id="t4" style="top:1150px">Nu op <em>Android.</em></div>
+<div class="layer" id="t5" style="top:1330px"><span class="pill">▶ Download gratis · link in bio</span></div>
+<div class="layer sub" id="t6" style="top:1520px">iPhone volgt binnenkort 🍏</div>
+<script>
+const R=60, W=Math.sqrt(3)*R, H=1.5*R, cx=540, cy=960;
+const cols=['#B3FA7A','#B3FA7A','#B3FA7A','#3FC6B8','#A88FFF','#F2B45A'];
+let seed=9; const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+const cells=[]; let html='';
+for(let r=-1;r<1920/H+2;r++) for(let c=-1;c<1080/W+2;c++){
+  const x=c*W+(r%2?W/2:0), y=r*H;
+  const pts=[...Array(6)].map((_,i)=>{const a=Math.PI/180*(60*i-30);return (x+(R-5)*Math.cos(a)).toFixed(1)+','+(y+(R-5)*Math.sin(a)).toFixed(1)}).join(' ');
+  const d=Math.hypot(x-cx,y-cy);
+  cells.push({d:d+rnd()*260, col:cols[Math.floor(rnd()*cols.length)], lit:rnd()<0.62});
+  html+=`<polygon points="${pts}" fill="none" stroke="#ffffff" stroke-opacity=".05" stroke-width="2"/>`;
+}
+const svg=document.getElementById('hex'); svg.innerHTML=html; const polys=[...svg.querySelectorAll('polygon')];
+const ease=x=>x<0?0:x>1?1:1-Math.pow(1-x,3);
+const win=(t,a,b)=>ease((t-a)/(b-a));
+const $=id=>document.getElementById(id);
+function show(el,o,dy=0,s=1){el.style.opacity=o; el.style.transform=`translateY(${dy}px) scale(${s})`;}
+window.render=function(t){
+  // honeycomb lights up in a wave from the centre
+  const front=t*520;
+  polys.forEach((p,i)=>{const c=cells[i]; if(c.lit&&c.d<front){const k=Math.min(1,(front-c.d)/160);
+      p.setAttribute('fill',c.col); p.setAttribute('fill-opacity',(.32*k).toFixed(2)); p.setAttribute('stroke',c.col); p.setAttribute('stroke-opacity',(.05+.7*k).toFixed(2));}
+    else {p.setAttribute('fill','none'); p.setAttribute('stroke','#ffffff'); p.setAttribute('stroke-opacity','.05');}});
+  // scene 1 (0-3s)
+  const out1=1-win(t,2.7,3.1);
+  show($('t1'),win(t,0.2,0.7)*out1,(1-win(t,0.2,0.7))*40);
+  show($('t2'),win(t,1.0,1.5)*out1,(1-win(t,1.0,1.5))*40);
+  // scene 2 (3-6.2s)
+  const in2=win(t,3.0,3.6), out2=1-win(t,5.9,6.3);
+  show($('t3'),in2*out2,(1-in2)*-40);
+  const ph=$('phone'); ph.style.opacity=out2; ph.style.top=(560+(1-in2)*1400)+'px'; ph.style.transform=`translateX(-50%) rotate(${-4+in2*4}deg)`;
+  [['c1',3.9,120,820],['c2',4.4,780,1060],['c3',4.9,640,1500]].forEach(([id,t0,x,y])=>{const k=win(t,t0,t0+0.3);const e=$(id);
+    e.style.left=x+'px'; e.style.top=(y-k*30)+'px'; e.style.opacity=k*out2; e.style.transform=`scale(${0.6+0.4*k})`;});
+  // scene 3 (6.2-10s)
+  const m=win(t,6.2,6.8); $('mark').style.opacity=m; $('mark').style.transform=`translateX(-50%) scale(${0.5+0.5*m}) rotate(${(1-m)*-20}deg)`;
+  const w=win(t,6.6,7.1); $('word').style.opacity=w; $('word').style.transform=`translateX(-50%) translateY(${(1-w)*30}px)`;
+  show($('t4'),win(t,7.0,7.5),(1-win(t,7.0,7.5))*40);
+  const p=win(t,7.5,8.0); show($('t5'),p,0,0.85+0.15*p+0.02*Math.sin(t*6)*(t>8?1:0));
+  show($('t6'),win(t,8.1,8.6));
+  $('shade').style.opacity=0.6+0.4*win(t,6.0,6.6);
+};
+render(0);
+</script>
+</body></html>
