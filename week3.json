@@ -1,0 +1,28 @@
+[
+ {
+  "id": "2026-12-19-status",
+  "due": "2026-12-19T19:00:00+01:00",
+  "design": {
+   "seed": 27,
+   "litX": 900,
+   "litY": 1100,
+   "phone": "phone-3.png",
+   "eyebrow": "Wat doe je?",
+   "title": "Eén tik.<br>Iedereen <em>weet</em> het.",
+   "sub": "Studying, coffee?, out tonight of bored, come: laat je vrienden zien waar je zin in hebt.",
+   "pill": "☕ coffee? 🤙 bored, come",
+   "pillStyle": "ghost"
+  },
+  "caption": "Eén tik en je crew weet hoe laat het is ☕\n\nIn Hoolo zet je een status: studying, coffee?, out tonight of gewoon bored, come. Je vrienden zien meteen wie er zin heeft, zonder groepsapp vol \"wie is er vanavond?\".\n\nWelke status staat bij jou het vaakst aan? 👇\n\n🔔 Binnenkort op Android, volg ons\n\n#hoolo #vrienden #afspreken #utrecht #studentenleven"
+ },
+ {
+  "id": "2026-12-13-schoolwars",
+  "type": "reel",
+  "due": "2026-12-13T19:00:00+01:00",
+  "src": "reels/src/2026-12-13-schoolwars.html",
+  "caption": "Uni of hogeschool: wie claimt Utrecht? ⚔️\n\nIn School wars kies je je school, zet je bewakers op gebieden en verdedig je ze als er een aanval komt. Gebied kwijt? Dan heb je nog even om het terug te pakken.\n\nWelke school wint in jouw stad? Tag je studiegenoten 👇\n\n🔔 Binnenkort op Android, volg ons voor de launch\n\n#hoolo #utrecht #studentenleven #schoolwars #student"
+ },
+ {
+  "note": "Hergebruikt na uitgestelde Android-launch (captions 'binnenkort'): 2026-12-08 crews, 2026-12-10 xp, 2026-12-12 precisie, 2026-12-15 meme, 2026-12-17 quests"
+ }
+]
