@@ -9,7 +9,7 @@ Spelregels
 - Vergelijk met de gemiddelde score van de posts ervoor (de baseline). Met minder dan ~20 bereik/impressies per post is er geen conclusie: dan "te weinig data" noteren en de test laten doorlopen.
 - Beter: houden en de volgende variabele proberen. Slechter of gelijk: terug naar de vorige stijl.
 - Juiste flow gevonden: als een stijl per kanaal over minstens 2 tests of 4 weken duidelijk en consequent beter scoort dan de baseline (niet door één uitschieter), krijgt Schelte een aparte melding "Juiste flow gevonden voor <kanaal>" met de stijl en de cijfers ervoor en erna. Daarna alleen nog af en toe kleine tests; terugzakken wordt ook gemeld.
-- Binnen de vaste kaders blijven: huisstijl herkenbaar, geen verzonnen claims of cijfers, 18+, X speels en niet te adverterend.
+- Binnen de vaste kaders blijven: huisstijl herkenbaar, geen verzonnen claims of cijfers, niet specifiek op minderjarigen gericht zolang de app 18+ is, X speels en niet te adverterend.
 
 ## Baseline (8 december 2026)
 
