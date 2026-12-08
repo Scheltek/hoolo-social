@@ -1,0 +1,17 @@
+[
+ {
+  "id": "2026-12-08-teaser-ios",
+  "due": "now",
+  "design": {
+   "seed": 41,
+   "litX": 540,
+   "litY": 700,
+   "phone": "phone-1.png",
+   "eyebrow": "Utrecht, opgelet",
+   "title": "We komen<br><em>eraan.</em> 👀",
+   "sub": "Je stad als spel, samen met je vrienden. Op Android én iPhone.",
+   "pill": "🔔 Binnenkort op Android & iPhone"
+  },
+  "caption": ""
+ }
+]
