@@ -1,0 +1,17 @@
+[
+ {
+  "id": "2026-12-08-teaser",
+  "due": "now",
+  "design": {
+   "seed": 41,
+   "litX": 540,
+   "litY": 700,
+   "phone": "phone-1.png",
+   "eyebrow": "Utrecht, opgelet",
+   "title": "We komen<br><em>eraan.</em> 👀",
+   "sub": "Je stad als spel, samen met je vrienden. Hexagon voor hexagon.",
+   "pill": "🔔 Binnenkort op Android"
+  },
+  "caption": ""
+ }
+]
