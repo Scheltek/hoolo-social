@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face { font-family: Nunito; src: url(../../assets/nunito.ttf); font-weight: 200 1000; }
+:root { --night:#0E121C; --panel:#1A1F2E; --mint:#B3FA7A; --purple:#A88FFF; --red:#FF5A6E; --text:#F4F6FB; --gold:#FFD15C; --muted:#9AA3B8; }
+* { margin:0; padding:0; box-sizing:border-box; }
+body { width:1080px; height:1920px; background:var(--night); font-family:Nunito, sans-serif; color:var(--text); overflow:hidden; position:relative; }
+#hex { position:absolute; inset:0; }
+.layer { position:absolute; left:0; right:0; text-align:center; }
+.big { font-weight:900; font-size:132px; letter-spacing:-3px; line-height:1.02; }
+.mid { font-weight:900; font-size:84px; line-height:1.08; letter-spacing:-1px; }
+.mid em, .big em { font-style:normal; color:var(--mint); }
+.big b, .mid b { color:var(--purple); }
+.sub { font-size:46px; color:var(--muted); font-weight:700; }
+.pill { display:inline-block; background:var(--mint); color:var(--night); font-weight:900; font-size:52px; padding:30px 54px; border-radius:36px; }
+.chip { position:absolute; color:var(--night); font-weight:900; font-size:46px; padding:16px 28px; border-radius:22px; box-shadow:0 10px 40px rgba(0,0,0,.55); white-space:nowrap; }
+.team { position:absolute; top:1180px; width:430px; padding:34px 10px; border-radius:40px; text-align:center; font-weight:900; font-size:54px; white-space:nowrap; color:var(--night); }
+#vs { position:absolute; left:0; right:0; top:1300px; text-align:center; font-weight:900; font-size:72px; color:var(--text); }
+#mark { position:absolute; left:50%; top:430px; width:280px; }
+#word { position:absolute; left:50%; top:750px; width:400px; }
+.shade { position:absolute; inset:0; background:radial-gradient(ellipse at 50% 45%, rgba(14,18,28,.0), rgba(14,18,28,.85) 75%); }
+.big i, .mid i { font-style:normal; color:var(--gold); }
+#gold { position:absolute; left:0; top:0; width:1080px; height:1920px; pointer-events:none; }
+.spark { position:absolute; font-size:64px; }
+</style></head>
+<body>
+<svg id="hex" viewBox="0 0 1080 1920"></svg>
+<div class="shade" id="shade"></div>
+<svg id="gold" viewBox="0 0 1080 1920"><polygon id="gh" fill="#FFD15C" fill-opacity=".35" stroke="#FFD15C" stroke-width="8"/></svg>
+<div class="spark" id="s1">✨</div><div class="spark" id="s2">✨</div>
+<!-- scene 1 -->
+<div class="layer big" id="t1" style="top:260px">Ergens bij jou<br>in de <i>buurt...</i></div>
+<!-- scene 2 -->
+<div class="layer mid" id="t2" style="top:200px">Elke dag één<br><i>gouden</i> hexagon.</div>
+<div class="layer sub" id="t3" style="top:420px">Dichtbij. Elke dag een nieuwe.</div>
+<div class="chip" id="c1" style="background:#FFD15C">✨ Golden hex</div>
+<div class="chip" id="c2" style="background:var(--purple)">🗺️ Kras hem open</div>
+<div class="chip" id="c3" style="background:var(--mint)">⚡ +50 XP</div>
+<!-- scene 3 -->
+<img id="mark" src="../../assets/hoolo-mark.svg">
+<img id="word" src="../../assets/hoolo-wordmark.svg">
+<div class="layer mid" id="t4" style="top:1000px">Vind jij hem<br><em>vandaag?</em></div>
+<div class="layer" id="t5" style="top:1250px"><span class="pill">📲 Download gratis · link in bio</span></div>
+<div class="layer sub" id="t6" style="top:1440px">Nu op Android · iPhone volgt 🍏</div>
+<script>
+const R=60, W=Math.sqrt(3)*R, H=1.5*R;
+let seed=29; const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+const cells=[]; let html='';
+for(let r=-1;r<1920/H+2;r++) for(let c=-1;c<1080/W+2;c++){
+  const x=c*W+(r%2?W/2:0), y=r*H;
+  const pts=[...Array(6)].map((_,i)=>{const a=Math.PI/180*(60*i-30);return (x+(R-5)*Math.cos(a)).toFixed(1)+','+(y+(R-5)*Math.sin(a)).toFixed(1)}).join(' ');
+  cells.push({x,y,lit:rnd()<0.45,ph:rnd()*6.28,d:Math.hypot(x-540,y-960)});
+  html+=`<polygon points="${pts}" fill="none" stroke="#ffffff" stroke-opacity=".05" stroke-width="2"/>`;
+}
+const svg=document.getElementById('hex'); svg.innerHTML=html; const polys=[...svg.querySelectorAll('polygon')];
+const ease=x=>x<0?0:x>1?1:1-Math.pow(1-x,3);
+const win=(t,a,b)=>ease((t-a)/(b-a));
+const $=id=>document.getElementById(id);
+function show(el,o,dy=0,s=1){el.style.opacity=o; el.style.transform=`translateY(${dy}px) scale(${s})`;}
+function goldPts(cx,cy,r){return [...Array(6)].map((_,i)=>{const a=Math.PI/180*(60*i-30);return (cx+r*Math.cos(a)).toFixed(1)+','+(cy+r*Math.sin(a)).toFixed(1)}).join(' ');}
+window.render=function(t){
+  // explored mint area grows from center
+  const grow=win(t,0,2.2)*700;
+  polys.forEach((p,i)=>{const c=cells[i];
+    if(c.lit && c.d<grow){p.setAttribute('fill','#B3FA7A'); p.setAttribute('fill-opacity','.16'); p.setAttribute('stroke','#B3FA7A'); p.setAttribute('stroke-opacity','.45');}
+    else {p.setAttribute('fill','none'); p.setAttribute('stroke','#ffffff'); p.setAttribute('stroke-opacity','.05');}});
+  // golden hex: appears at 1.4s, pulses; scratched open at ~5.6s
+  const g=win(t,1.4,2.0), open=win(t,5.6,6.1);
+  const cx=540, cy=960, r=(R*1.9)*(0.6+0.4*g)*(1+0.05*Math.sin(t*4));
+  const gh=$('gh'); gh.setAttribute('points',goldPts(cx,cy,r));
+  gh.setAttribute('opacity',(g*(1-win(t,6.8,7.2))).toFixed(2));
+  gh.setAttribute('fill-opacity',(0.3+0.5*open).toFixed(2));
+  [['s1',cx+90,cy-190,0],['s2',cx-170,cy+60,1.7]].forEach(([id,x,y,ph])=>{const e=$(id);
+    e.style.left=x+'px'; e.style.top=(y+8*Math.sin(t*3+ph))+'px';
+    e.style.opacity=g*(0.6+0.4*Math.sin(t*5+ph))*(1-win(t,6.8,7.2)); e.style.transform=`scale(${0.8+0.3*Math.sin(t*4+ph)})`;});
+  // scene 1 (0-3.2s)
+  const out1=1-win(t,2.9,3.3);
+  show($('t1'),win(t,0.2,0.7)*out1,(1-win(t,0.2,0.7))*40);
+  // scene 2 (3.2-7s)
+  const in2=win(t,3.2,3.8), out2=1-win(t,6.7,7.1);
+  show($('t2'),in2*out2,(1-in2)*-40);
+  show($('t3'),win(t,3.6,4.1)*out2);
+  [['c1',4.0,140,1190],['c2',4.8,520,1300],['c3',5.8,330,1420]].forEach(([id,t0,x,y])=>{const k=win(t,t0,t0+0.35);const e=$(id);
+    e.style.left=x+'px'; e.style.top=(y-k*30)+'px'; e.style.opacity=k*out2; e.style.transform=`scale(${0.6+0.4*k})`;});
+  // scene 3 (7-12s)
+  const m=win(t,7.0,7.6); $('mark').style.opacity=m; $('mark').style.transform=`translateX(-50%) scale(${0.5+0.5*m}) rotate(${(1-m)*-20}deg)`;
+  const w=win(t,7.4,7.9); $('word').style.opacity=w; $('word').style.transform=`translateX(-50%) translateY(${(1-w)*30}px)`;
+  show($('t4'),win(t,7.8,8.3),(1-win(t,7.8,8.3))*40);
+  const p=win(t,8.4,8.9); show($('t5'),p,0,0.85+0.15*p+0.02*Math.sin(t*6)*(t>9?1:0));
+  show($('t6'),win(t,9.0,9.5));
+  $('shade').style.opacity=0.55+0.45*win(t,6.8,7.4);
+};
+render(0);
+</script>
+</body></html>

@@ -22,3 +22,11 @@ Spelregels
 | Start | Kanaal | Wat veranderd | Posts | Resultaat vs baseline | Besluit |
 |---|---|---|---|---|---|
 | 8 dec | X | Toon naar speels/achter de schermen + #buildinpublic (opdracht Schelte, geen test) | 9, 11, 14 dec | nog meten | nieuwe basis |
+| 9 dec | Instagram | Locatietag op nieuwe posts (wens Schelte; Science Park op Reel 13 dec, Oude Gracht op Reel 20 dec) | 13, 20 dec | nog meten | loopt |
+| 16 dec | X | Alleen tekst (geen screenshot) bij een bug-verhaal, vergelijken met eerdere posts met screenshot | 16 dec | nog meten | loopt |
+
+## Meting 9 december 2026
+
+- Instagram (bereik/weergaven): launch-Reel 8 dec 6 bereik, 8 weergaven, 1 like (beste tot nu toe); teaser 8 dec 2 bereik; crews 8 dec 1 bereik; privacy 3 dec 1; intro 1 dec 1. Reel scoort hoger dan beeldposts, maar alles ligt ver onder ~20: geen conclusie.
+- X (impressies): launch-tweet 8 dec 3 en 1 reply; teaser 8 dec 3; Ghost 7 dec 2; iPhone-reply 1; bug-tweet 9 dec net verstuurd (0). Te weinig data.
+- Besluit: tests laten doorlopen; Reels houden minstens 1 per week.
