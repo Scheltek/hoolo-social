@@ -1,0 +1,36 @@
+[
+ {
+  "id": "2026-12-24-kerstdorp",
+  "due": "2026-12-24T19:00:00+01:00",
+  "design": {
+   "seed": 17,
+   "litX": 950,
+   "litY": 150,
+   "eyebrow": "Kerst bij je ouders?",
+   "title": "Je oude dorp<br>is nog <em>grijs.</em>",
+   "sub": "Elke straat waar je komt licht op op je kaart. Ook die waar je vroeger fietste.",
+   "pill": "🎄 Kras je jeugd open",
+   "foot": "Utrecht, je dorp, overal: elke hexagon telt"
+  },
+  "geo": {
+   "id": "1035393262",
+   "text": "Station Utrecht Centraal"
+  },
+  "caption": "Iedereen even terug naar het dorp 🎄\n\nOp Hoolo licht elke straat waar je komt op je kaart. Dus ook die rondjes langs de bakker, de oude school en dat ene bushokje. Tijd om je jeugd open te krassen.\n\nWelk dorp kras jij deze kerst vrij? Zet het in de comments 👇\n\n📲 Nu gratis op Android, link in bio\n\n#hoolo #kerst #ontdekjestad #thuis #utrecht"
+ },
+ {
+  "id": "2026-12-26-bankghost",
+  "due": "2026-12-26T19:00:00+01:00",
+  "design": {
+   "seed": 23,
+   "litX": 980,
+   "litY": 120,
+   "eyebrow": "Tweede kerstdag",
+   "title": "Locatie:<br><em>de bank.</em>",
+   "sub": "Ghost aan. Niemand hoeft te weten dat je al de hele dag restjes eet. 🍗",
+   "pill": "👻 Eén tik en je bent onzichtbaar",
+   "pillStyle": "ghost"
+  },
+  "caption": "Status vandaag: horizontaal 🛋️\n\nMet Ghost in Hoolo ben je in één tik onzichtbaar voor iedereen. Je vrienden zien niks en jij eet rustig de restjes op.\n\nTag de vriend die vandaag ook nergens heen gaat 👇\n\n📲 Nu gratis op Android, link in bio\n\n#hoolo #kerst #ghostmode #herkenbaar #vrienden"
+ }
+]
