@@ -22,8 +22,8 @@ Spelregels
 | Start | Kanaal | Wat veranderd | Posts | Resultaat vs baseline | Besluit |
 |---|---|---|---|---|---|
 | 8 dec | X | Toon naar speels/achter de schermen + #buildinpublic (opdracht Schelte, geen test) | 9, 11, 14 dec | nog meten | nieuwe basis |
-| 9 dec | Instagram | Locatietag op nieuwe posts (wens Schelte; Science Park op Reel 13 dec, Oude Gracht op Reel 20 dec, Utrecht Centraal op 24 dec) | 20, 24 dec | 13 dec: Buffer-error op locatie, Reel niet verstuurd | loopt, zie meting 13 dec |
-| 16 dec | X | Alleen tekst (geen screenshot) bij een bug-verhaal, vergelijken met eerdere posts met screenshot | 16, 18 dec | nog meten | loopt |
+| 9 dec | Instagram | Locatietag op nieuwe posts (wens Schelte; Science Park op Reel 13 dec, Oude Gracht op Reel 20 dec, Utrecht Centraal op 24 dec) | 20, 24, 27 dec | 13 dec: Buffer-error op locatie, Reel niet verstuurd | loopt, zie meting 13 dec |
+| 16 dec | X | Alleen tekst (geen screenshot) bij een bug-verhaal, vergelijken met eerdere posts met screenshot | 16, 18, 21, 23 dec | nog meten | loopt, beoordelen na 23 dec (4 posts) |
 
 ## Meting 9 december 2026
 
@@ -37,3 +37,10 @@ Spelregels
 - X (impressies): launch-tweet 8 dec 9 (1 reply); teaser 6; Ghost 7 dec 5; hexagons 11 dec 4; teleport-bug 9 dec 3. Te weinig data.
 - School wars-Reel 13 dec 19:00 niet verstuurd: Buffer-error ("bug that has been fixed now, remove and re-add the location field"). Locatie (Science Park) verwijderd, Reel opnieuw ingepland op di 22 dec 19:00 zonder locatie. Op de Reel van 20 dec de Oude Gracht-locatie weggehaald en opnieuw toegevoegd zoals Buffer adviseert. Controleren bij de run van 23 dec.
 - Besluit: tests laten doorlopen. Nieuw op Instagram: seizoensonderwerp (kerst) als gewone onderwerpwissel, geen aparte test.
+
+## Meting 16 december 2026
+
+- Instagram (bereik/weergaven): meme 15 dec 1/4; precisie 12 dec 1/1; XP 10 dec 1/3; crews 8 dec 1/3; launch-Reel 8 dec blijft beste (6/8, 1 like). Alles ver onder ~20: geen conclusie.
+- X (impressies): launch-tweet 9 (1 reply); teaser 8; Ghost 7 dec 6; hexagons 4; teleport-bug 3; Android/iPhone-look 14 dec 2; fietsen-op-de-bank 16 dec net verstuurd (0). Te weinig data.
+- Besluit: beide tests laten doorlopen (Instagram locatietag, X alleen tekst). Geen nieuwe variabele.
+- Feitencheck: "Ghost staat standaard aan" klopt niet meer. Sinds 12 november beginnen nieuwe accounts zichtbaar (Scheltek/hoolo: PRIVACY.md, AGENTS.md, migratie 048). Niet meer gebruiken. Wel juist: Ghost in een tik aan, per vriend kiezen wie wat ziet. Het stond in verstuurde posts van 3, 7 en 8 december; gemeld aan Schelte. Ingeplande posts bevatten de claim niet.
