@@ -22,7 +22,7 @@ Spelregels
 | Start | Kanaal | Wat veranderd | Posts | Resultaat vs baseline | Besluit |
 |---|---|---|---|---|---|
 | 8 dec | X | Toon naar speels/achter de schermen + #buildinpublic (opdracht Schelte, geen test) | 9, 11, 14 dec | nog meten | nieuwe basis |
-| 9 dec | Instagram | Locatietag op nieuwe posts (wens Schelte; Science Park op Reel 13 dec, Oude Gracht op Reel 20 dec, Utrecht Centraal op 24 dec) | 20, 24, 27 dec | 13 dec: Buffer-error op locatie, Reel niet verstuurd | loopt, zie meting 13 dec |
+| 9 dec | Instagram | Locatietag op nieuwe posts (wens Schelte; Science Park op Reel 13 dec, Oude Gracht op Reel 20 dec, Utrecht Centraal op 24 dec) | 20, 24, 27 dec | 13 en 20 dec: beide Reels Buffer-error op locatie, niet verstuurd | gestopt 20 dec (technisch, geen data); locaties weggehaald |
 | 16 dec | X | Alleen tekst (geen screenshot) bij een bug-verhaal, vergelijken met eerdere posts met screenshot | 16, 18, 21, 23 dec | nog meten | loopt, beoordelen na 23 dec (4 posts) |
 
 ## Meting 9 december 2026
@@ -44,3 +44,10 @@ Spelregels
 - X (impressies): launch-tweet 9 (1 reply); teaser 8; Ghost 7 dec 6; hexagons 4; teleport-bug 3; Android/iPhone-look 14 dec 2; fietsen-op-de-bank 16 dec net verstuurd (0). Te weinig data.
 - Besluit: beide tests laten doorlopen (Instagram locatietag, X alleen tekst). Geen nieuwe variabele.
 - Feitencheck: "Ghost staat standaard aan" klopt niet meer. Sinds 12 november beginnen nieuwe accounts zichtbaar (Scheltek/hoolo: PRIVACY.md, AGENTS.md, migratie 048). Niet meer gebruiken. Wel juist: Ghost in een tik aan, per vriend kiezen wie wat ziet. Het stond in verstuurde posts van 3, 7 en 8 december; gemeld aan Schelte. Ingeplande posts bevatten de claim niet.
+
+## Meting 20 december 2026
+
+- Instagram (bereik/weergaven): status 19 dec 0/0; quests 17 dec 1/2; Founding Explorers 16 dec 0/0; meme 15 dec 1/4; precisie 12 dec 1/1; XP 10 dec 1/3. Launch-Reel 8 dec blijft beste (6/8, 1 like). Alles ver onder ~20: geen conclusie.
+- Gouden-hexagon-Reel 20 dec 19:00 niet verstuurd: dezelfde Buffer-error op het locatieveld (Oude Gracht), ook na verwijderen en opnieuw toevoegen op 13 dec. Locatie weggehaald en Reel verplaatst naar di 29 dec 19:00. Ook de locaties op 24 dec (Utrecht Centraal) en 27 dec (Wilhelminapark) weggehaald. Locatietest gestopt; LOCATIONS.md op pauze. Gemeld aan Schelte.
+- X (impressies): bug-tweet trail 18 dec 1; fietsen-op-de-bank 16 dec 3; Android/iPhone-look 14 dec 3; hexagons 11 dec 5; teleport-bug 9 dec 4. Nog geen interacties. Te weinig data; test alleen tekst loopt door tot en met 23 dec.
+- Besluit: Instagram geen nieuwe variabele zolang het bereik zo laag is en de Reel-verzending niet is bevestigd; Reels (zonder locatie) houden. X: test laten afronden, 25 dec ook alleen tekst.
