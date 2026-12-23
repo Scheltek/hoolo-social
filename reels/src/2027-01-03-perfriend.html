@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face { font-family: Nunito; src: url(../../assets/nunito.ttf); font-weight: 200 1000; }
+:root { --night:#0E121C; --panel:#1A1F2E; --mint:#B3FA7A; --purple:#A88FFF; --red:#FF5A6E; --text:#F4F6FB; --gold:#FFD15C; --muted:#9AA3B8; }
+* { margin:0; padding:0; box-sizing:border-box; }
+body { width:1080px; height:1920px; background:var(--night); font-family:Nunito, sans-serif; color:var(--text); overflow:hidden; position:relative; }
+#hex { position:absolute; inset:0; }
+.layer { position:absolute; left:0; right:0; text-align:center; }
+.big { font-weight:900; font-size:132px; letter-spacing:-3px; line-height:1.02; }
+.mid { font-weight:900; font-size:84px; line-height:1.08; letter-spacing:-1px; }
+.mid em, .big em { font-style:normal; color:var(--mint); }
+.big b, .mid b { color:var(--purple); }
+.sub { font-size:46px; color:var(--muted); font-weight:700; }
+.pill { display:inline-block; background:var(--mint); color:var(--night); font-weight:900; font-size:52px; padding:30px 54px; border-radius:36px; }
+.chip { position:absolute; color:var(--night); font-weight:900; font-size:46px; padding:16px 28px; border-radius:22px; box-shadow:0 10px 40px rgba(0,0,0,.55); white-space:nowrap; }
+.team { position:absolute; top:1180px; width:430px; padding:34px 10px; border-radius:40px; text-align:center; font-weight:900; font-size:54px; white-space:nowrap; color:var(--night); }
+#vs { position:absolute; left:0; right:0; top:1300px; text-align:center; font-weight:900; font-size:72px; color:var(--text); }
+#mark { position:absolute; left:50%; top:430px; width:280px; }
+#word { position:absolute; left:50%; top:750px; width:400px; }
+.shade { position:absolute; inset:0; background:radial-gradient(ellipse at 50% 45%, rgba(14,18,28,.0), rgba(14,18,28,.85) 75%); }
+.big i, .mid i { font-style:normal; color:var(--gold); }
+#gold { position:absolute; left:0; top:0; width:1080px; height:1920px; pointer-events:none; }
+.spark { position:absolute; font-size:64px; }
+.row { position:absolute; left:110px; width:860px; height:150px; background:var(--panel); border-radius:40px; display:flex; align-items:center; padding:0 40px; font-weight:900; font-size:52px; box-shadow:0 10px 40px rgba(0,0,0,.5); }
+.row .who { flex:1; }
+.row .lvl { color:var(--night); font-size:44px; padding:12px 26px; border-radius:24px; }
+</style></head>
+<body>
+<svg id="hex" viewBox="0 0 1080 1920"></svg>
+<div class="shade" id="shade"></div>
+<div class="layer big" id="t1" style="top:300px">Wie ziet<br>waar je <em>bent?</em></div>
+<div class="layer sub" id="t1b" style="top:620px">Spoiler: niet iedereen.</div>
+<div class="layer mid" id="t2" style="top:220px">Jij kiest.<br><b>Per vriend.</b></div>
+<div class="layer sub" id="t3" style="top:440px">Uit · stad · buurt · exact</div>
+<div class="row" id="r1" style="top:640px"><span class="who">💼 Collega</span><span class="lvl" style="background:var(--purple)">stad</span></div>
+<div class="row" id="r2" style="top:820px"><span class="who">📚 Studiegenoot</span><span class="lvl" style="background:#C9B8FF">buurt</span></div>
+<div class="row" id="r3" style="top:1000px"><span class="who">🫶 Beste vriend</span><span class="lvl" style="background:var(--mint)">exact 📍</span></div>
+<div class="row" id="r4" style="top:1180px"><span class="who">🙈 Je ex</span><span class="lvl" style="background:var(--muted)">uit</span></div>
+<div class="layer sub" id="t3b" style="top:1400px">En Ghost? Eén tik en je bent weg 👻</div>
+<img id="mark" src="../../assets/hoolo-mark.svg">
+<img id="word" src="../../assets/hoolo-wordmark.svg">
+<div class="layer mid" id="t4" style="top:1000px">Jouw kaart,<br><em>jouw regels.</em></div>
+<div class="layer" id="t5" style="top:1250px"><span class="pill">📲 Download gratis · link in bio</span></div>
+<div class="layer sub" id="t6" style="top:1440px">Nu op Android · iPhone volgt 🍏</div>
+<script>
+const R=60, W=Math.sqrt(3)*R, H=1.5*R;
+let seed=41; const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+const cells=[]; let html='';
+for(let r=-1;r<1920/H+2;r++) for(let c=-1;c<1080/W+2;c++){
+  const x=c*W+(r%2?W/2:0), y=r*H;
+  const pts=[...Array(6)].map((_,i)=>{const a=Math.PI/180*(60*i-30);return (x+(R-5)*Math.cos(a)).toFixed(1)+','+(y+(R-5)*Math.sin(a)).toFixed(1)}).join(' ');
+  cells.push({x,y,lit:rnd()<0.4,d:Math.hypot(x-540,y-960)});
+  html+=`<polygon points="${pts}" fill="none" stroke="#ffffff" stroke-opacity=".05" stroke-width="2"/>`;
+}
+const svg=document.getElementById('hex'); svg.innerHTML=html; const polys=[...svg.querySelectorAll('polygon')];
+const ease=x=>x<0?0:x>1?1:1-Math.pow(1-x,3);
+const win=(t,a,b)=>ease((t-a)/(b-a));
+const $=id=>document.getElementById(id);
+function show(el,o,dy=0,s=1){el.style.opacity=o; el.style.transform=`translateY(${dy}px) scale(${s})`;}
+window.render=function(t){
+  const grow=win(t,0,2.4)*800, fade=1-0.6*win(t,3.2,3.8)+0.6*win(t,7.4,8.0);
+  polys.forEach((p,i)=>{const c=cells[i];
+    if(c.lit && c.d<grow){p.setAttribute('fill','#A88FFF'); p.setAttribute('fill-opacity',(.16*fade).toFixed(3)); p.setAttribute('stroke','#A88FFF'); p.setAttribute('stroke-opacity',(.45*fade).toFixed(3));}
+    else {p.setAttribute('fill','none'); p.setAttribute('stroke','#ffffff'); p.setAttribute('stroke-opacity','.05');}});
+  const out1=1-win(t,2.9,3.3);
+  show($('t1'),win(t,0.2,0.7)*out1,(1-win(t,0.2,0.7))*40);
+  show($('t1b'),win(t,1.2,1.7)*out1);
+  const in2=win(t,3.2,3.8), out2=1-win(t,7.6,8.0);
+  show($('t2'),in2*out2,(1-in2)*-40);
+  show($('t3'),win(t,3.6,4.1)*out2);
+  [['r1',4.1],['r2',4.7],['r3',5.3],['r4',5.9]].forEach(([id,t0])=>{const k=win(t,t0,t0+0.4);
+    show($(id),k*out2,0,1); $(id).style.transform=`translateX(${(1-k)*-120}px)`;});
+  show($('t3b'),win(t,6.6,7.0)*out2);
+  const m=win(t,8.0,8.6); $('mark').style.opacity=m; $('mark').style.transform=`translateX(-50%) scale(${0.5+0.5*m}) rotate(${(1-m)*-20}deg)`;
+  const w=win(t,8.4,8.9); $('word').style.opacity=w; $('word').style.transform=`translateX(-50%) translateY(${(1-w)*30}px)`;
+  show($('t4'),win(t,8.8,9.3),(1-win(t,8.8,9.3))*40);
+  const p=win(t,9.4,9.9); show($('t5'),p,0,0.85+0.15*p+0.02*Math.sin(t*6)*(t>10?1:0));
+  show($('t6'),win(t,10.0,10.5));
+  $('shade').style.opacity=0.55+0.45*win(t,7.8,8.4);
+};
+render(0);
+</script>
+</body></html>

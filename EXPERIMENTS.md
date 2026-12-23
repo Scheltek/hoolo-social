@@ -23,7 +23,7 @@ Spelregels
 |---|---|---|---|---|---|
 | 8 dec | X | Toon naar speels/achter de schermen + #buildinpublic (opdracht Schelte, geen test) | 9, 11, 14 dec | nog meten | nieuwe basis |
 | 9 dec | Instagram | Locatietag op nieuwe posts (wens Schelte; Science Park op Reel 13 dec, Oude Gracht op Reel 20 dec, Utrecht Centraal op 24 dec) | 20, 24, 27 dec | 13 en 20 dec: beide Reels Buffer-error op locatie, niet verstuurd | gestopt 20 dec (technisch, geen data); locaties weggehaald |
-| 16 dec | X | Alleen tekst (geen screenshot) bij een bug-verhaal, vergelijken met eerdere posts met screenshot | 16, 18, 21, 23 dec | nog meten | loopt, beoordelen na 23 dec (4 posts) |
+| 16 dec | X | Alleen tekst (geen screenshot) bij een bug-verhaal, vergelijken met eerdere posts met screenshot | 16, 18, 21, 23 dec (+25, 28, 30 dec) | gem. 2,0 impressies (3/1/1/3) vs 4,0 met screenshot (11 en 14 dec: 5/3); alles ver onder ~20 | te weinig data: verlengd t/m 30 dec, daarna opnieuw beoordelen |
 
 ## Meting 9 december 2026
 
@@ -51,3 +51,11 @@ Spelregels
 - Gouden-hexagon-Reel 20 dec 19:00 niet verstuurd: dezelfde Buffer-error op het locatieveld (Oude Gracht), ook na verwijderen en opnieuw toevoegen op 13 dec. Locatie weggehaald en Reel verplaatst naar di 29 dec 19:00. Ook de locaties op 24 dec (Utrecht Centraal) en 27 dec (Wilhelminapark) weggehaald. Locatietest gestopt; LOCATIONS.md op pauze. Gemeld aan Schelte.
 - X (impressies): bug-tweet trail 18 dec 1; fietsen-op-de-bank 16 dec 3; Android/iPhone-look 14 dec 3; hexagons 11 dec 5; teleport-bug 9 dec 4. Nog geen interacties. Te weinig data; test alleen tekst loopt door tot en met 23 dec.
 - Besluit: Instagram geen nieuwe variabele zolang het bereik zo laag is en de Reel-verzending niet is bevestigd; Reels (zonder locatie) houden. X: test laten afronden, 25 dec ook alleen tekst.
+
+## Meting 23 december 2026
+
+- Instagram (bereik/weergaven): School wars-Reel 22 dec 4/4 (gem. kijktijd 5,1 s), verstuurd zonder error: Reels zonder locatie werken. Status 19 dec 0/0; quests 17 dec 1/2; Founding Explorers 16 dec 1/1; meme 15 dec 1/4. Reels (8 dec 6, 22 dec 4) blijven boven beeldposts (0 tot 1), maar alles ver onder ~20: geen conclusie.
+- X (impressies): iPhone-bundel 23 dec 3 (1 interactie); XP-balans 21 dec 1; trail 18 dec 1; fietsen-op-de-bank 16 dec 3. Geen likes of replies. Test alleen tekst: te weinig data, verlengd t/m 30 dec.
+- Gouden-hexagon-Reel 29 dec: geen locatie meer, status scheduled; Buffer toont nog de oude foutmelding van 20 dec. Controleren na 29 dec.
+- Besluit: Instagram geen nieuwe variabele; wel meer Reels (extra Reel 3 jan, per vriend kiezen). X: test alleen tekst loopt door (28 en 30 dec ook alleen tekst).
+- Locaties: blijven op pauze (zie LOCATIONS.md). Zoekopdracht Neude leverde opnieuw geen locatiepagina op.
