@@ -1,0 +1,32 @@
+[
+ {
+  "id": "2027-01-05-nieuwetelefoon",
+  "due": "2027-01-05T19:00:00+01:00",
+  "design": {
+   "seed": 61,
+   "litX": 820,
+   "litY": 300,
+   "eyebrow": "Nieuwe telefoon gekregen?",
+   "title": "Je kaart<br><em>verhuist mee.</em>",
+   "sub": "Zet Backup & smart places aan en je ontdekte gebieden staan op je nieuwe telefoon gewoon weer klaar.",
+   "pill": "☁️ Eén keer aanzetten, klaar",
+   "foot": "Nieuwe telefoon, zelfde kaart."
+  },
+  "caption": "Nieuwe telefoon onder de kerstboom? 🎁\n\nJe Hoolo-kaart gaat gewoon mee. Zet één keer Backup & smart places aan en al je ontdekte gebieden staan op je nieuwe telefoon weer klaar. Versleuteld bewaard, en jij beslist of het aan staat.\n\nWie van je vrienden heeft er ook een nieuwe telefoon bij? Tag ze 👇\n\n📲 Nu gratis op Android, link in bio\n\n#hoolo #utrecht #nieuwetelefoon #ontdekjestad #vrienden"
+ },
+ {
+  "id": "2027-01-09-tentamenpauze",
+  "due": "2027-01-09T19:00:00+01:00",
+  "design": {
+   "seed": 67,
+   "litX": 220,
+   "litY": 980,
+   "eyebrow": "Tentamenweken",
+   "title": "Blokje om<br>tussen de <em>stof.</em>",
+   "sub": "Even je hoofd leeg. Neem een straat waar je nog nooit was en je kaart licht op.",
+   "pill": "✨ Nieuw gebied? +10 XP",
+   "foot": "Studeren is zwaar. Pauze is XP."
+  },
+  "caption": "Tentamenstress? Even een blokje om 📚\n\nNeem in je pauze een straat waar je nog nooit was. Op Hoolo licht hij op je kaart op en elk nieuw gebied levert +10 XP op. Hoofd leeg, kaart voller.\n\nWat is jouw vaste studeerpauze-rondje? Zet het in de comments 👇\n\n📲 Nu gratis op Android, link in bio\n\n#hoolo #utrecht #tentamens #studentenleven #studeren"
+ }
+]

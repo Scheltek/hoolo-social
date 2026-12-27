@@ -59,3 +59,10 @@ Spelregels
 - Gouden-hexagon-Reel 29 dec: geen locatie meer, status scheduled; Buffer toont nog de oude foutmelding van 20 dec. Controleren na 29 dec.
 - Besluit: Instagram geen nieuwe variabele; wel meer Reels (extra Reel 3 jan, per vriend kiezen). X: test alleen tekst loopt door (28 en 30 dec ook alleen tekst).
 - Locaties: blijven op pauze (zie LOCATIONS.md). Zoekopdracht Neude leverde opnieuw geen locatiepagina op.
+
+## Meting 27 december 2026
+
+- Instagram (bereik/weergaven): uitbuikrondje 27 dec net verstuurd (nog geen cijfers); bank-Ghost 26 dec 0/0; kerstdorp 24 dec 0/0; School wars-Reel 22 dec 4/4 (gem. kijktijd 5,1 s); status 19 dec 0/0; quests 17 dec 1/2. Reels blijven de enige posts met meer dan 1 bereik (8 dec 6, 22 dec 4). Alles ver onder ~20: geen conclusie.
+- X (impressies): kerstwandeltip 25 dec 1; iPhone-bundel 23 dec 4; XP-balans 21 dec 1; trail 18 dec 1. Geen likes, replies of reposts. Test alleen tekst: gem. 2,0 (8 posts) vs 4,0 met screenshot, maar alles ver onder ~20: te weinig data, loopt door (1 jan ook alleen tekst).
+- Gouden-hexagon-Reel 29 dec: Buffer toont nog de oude foutmelding van 20 dec; locatieveld expliciet leeggemaakt. Controleren na 29 dec.
+- Besluit: Instagram geen nieuwe variabele; wel een Reel per week aanhouden (nieuwe Reel 7 jan, januari-voornemens-meme). X: test loopt door.
