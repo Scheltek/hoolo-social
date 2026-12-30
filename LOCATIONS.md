@@ -10,6 +10,6 @@ Locatietags voor Instagram-posts (Buffer: metadata.instagram.geolocation {id, te
 | Wilhelmina Park, Utrecht | 848425621 | https://www.instagram.com/explore/locations/848425621/netherlands/utrecht/wilhelmina-park-utrecht/ | Gevonden 16 dec; op 20 dec uit post 27 dec gehaald (locaties staan op pauze, zie onder) |
 | UMC Utrecht | 331278 | https://www.instagram.com/explore/locations/331278/netherlands/utrecht/umc-utrecht/ | Gevonden, niet gebruikt (ziekenhuis, past niet bij posts) |
 
-Nog niet gevonden: de stad Utrecht zelf, Neude, Domplein (zoekopdrachten 9, 13, 16, 23 en 27 dec leverden geen locatiepagina op). Zoek met WebSearch (allowed_domains instagram.com) naar "explore/locations" + plek en voeg ze hier toe.
+Nog niet gevonden: de stad Utrecht zelf, Neude, Domplein (zoekopdrachten 9, 13, 16, 23, 27 en 30 dec leverden geen locatiepagina op). Zoek met WebSearch (allowed_domains instagram.com) naar "explore/locations" + plek en voeg ze hier toe.
 
 **Pauze sinds 20 december 2026:** twee Reels met een locatie (13 en 20 dec) faalden allebei in Buffer op het locatieveld; Reels zonder locatie (8 dec) gingen wel goed. Alle locaties zijn uit ingeplande posts gehaald en nieuwe posts krijgen geen locatie tot Schelte het in Buffer zelf heeft getest of Buffer-support het oplost. Een beeldpost met locatie is nog nooit geprobeerd.

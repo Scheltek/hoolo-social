@@ -23,7 +23,8 @@ Spelregels
 |---|---|---|---|---|---|
 | 8 dec | X | Toon naar speels/achter de schermen + #buildinpublic (opdracht Schelte, geen test) | 9, 11, 14 dec | nog meten | nieuwe basis |
 | 9 dec | Instagram | Locatietag op nieuwe posts (wens Schelte; Science Park op Reel 13 dec, Oude Gracht op Reel 20 dec, Utrecht Centraal op 24 dec) | 20, 24, 27 dec | 13 en 20 dec: beide Reels Buffer-error op locatie, niet verstuurd | gestopt 20 dec (technisch, geen data); locaties weggehaald |
-| 16 dec | X | Alleen tekst (geen screenshot) bij een bug-verhaal, vergelijken met eerdere posts met screenshot | 16, 18, 21, 23 dec (+25, 28, 30 dec) | gem. 2,0 impressies (3/1/1/3) vs 4,0 met screenshot (11 en 14 dec: 5/3); alles ver onder ~20 | te weinig data: verlengd t/m 30 dec, daarna opnieuw beoordelen |
+| 16 dec | X | Alleen tekst (geen screenshot) bij een bug-verhaal, vergelijken met eerdere posts met screenshot | 16, 18, 21, 23 dec (+25, 28, 30 dec) | gem. 2,0 impressies (3/1/1/3) vs 4,0 met screenshot (11 en 14 dec: 5/3); alles ver onder ~20 | te weinig data (30 dec: tekst gem. 1,6 over 10 posts) |
+| 30 dec | X | Zelfde test, nu de screenshot-kant aanvullen (n=2 was te klein): ruwe app-screenshot bij een productverhaal | 4, 6 jan (+ volgende runs) | nog meten | vergelijken met tekst-gem. 1,6 zodra screenshot-kant ~4 posts heeft |
 
 ## Meting 9 december 2026
 
@@ -66,3 +67,10 @@ Spelregels
 - X (impressies): kerstwandeltip 25 dec 1; iPhone-bundel 23 dec 4; XP-balans 21 dec 1; trail 18 dec 1. Geen likes, replies of reposts. Test alleen tekst: gem. 2,0 (8 posts) vs 4,0 met screenshot, maar alles ver onder ~20: te weinig data, loopt door (1 jan ook alleen tekst).
 - Gouden-hexagon-Reel 29 dec: Buffer toont nog de oude foutmelding van 20 dec; locatieveld expliciet leeggemaakt. Controleren na 29 dec.
 - Besluit: Instagram geen nieuwe variabele; wel een Reel per week aanhouden (nieuwe Reel 7 jan, januari-voornemens-meme). X: test loopt door.
+
+## Meting 30 december 2026
+
+- Instagram (bereik/weergaven): gouden-hexagon-Reel 29 dec verstuurd zonder error, 3 bereik, 3 weergaven (gem. kijktijd 1,1 s); uitbuikrondje 27 dec 0/0; bank-Ghost 26 dec 0/0; kerstdorp 24 dec 0/0; School wars-Reel 22 dec 4/4. Reels blijven de enige posts met bereik boven 1 (8 dec 6, 22 dec 4, 29 dec 3); beeldposts sinds 19 dec allemaal 0. Alles ver onder ~20: geen conclusie.
+- X (impressies): 2026-jaaroverzicht-thread 30 dec net verstuurd (0); School wars-gevecht 28 dec 2; kerstwandeltip 25 dec 1; iPhone-bundel 23 dec 4; XP-balans 21 dec 1. Geen likes, replies of reposts. Alleen tekst: gem. 1,6 over 10 posts vs 4,0 met screenshot over 2 posts. Te weinig data voor een conclusie, maar de screenshot-kant is te dun: 4 en 6 jan krijgen een screenshot (phone-4 daily drop, phone-2 per vriend delen).
+- Besluit: Instagram geen nieuwe variabele; Reel per week aanhouden (3 en 7 jan staan). X: test loopt door met screenshots. Idee voor volgende X-post: hoolo.app/play (daily-spel in de browser, live op productie volgens repo-status 26 dec).
+- Locaties: blijven op pauze. Zoekopdracht Neude leverde opnieuw geen locatiepagina op.
